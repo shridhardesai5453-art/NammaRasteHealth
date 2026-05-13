@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/dashboard" />
+
+    <item
+        android:id="@+id/roadsFragment"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="@string/road_directory" />
+
+    <item
+        android:id="@+id/reportFragment"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/report_damage" />
+
+    <item
+        android:id="@+id/contractorFragment"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/contractor_info" />
+
+    <item
+        android:id="@+id/mapFragment"
+        android:icon="@android:drawable/ic_menu_mylocation"
+        android:title="@string/success_map" />
+
+</menu>

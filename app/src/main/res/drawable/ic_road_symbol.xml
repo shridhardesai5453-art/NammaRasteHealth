@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Night sky - deep blue black -->
+    <path
+        android:fillColor="#050D1A"
+        android:pathData="M0,0 L200,0 L200,80 L0,80 Z" />
+
+    <!-- Sky blue glow at horizon -->
+    <path
+        android:fillColor="#0A2540"
+        android:pathData="M0,55 L200,55 L200,80 L0,80 Z" />
+
+    <!-- Deep blue midnight layer -->
+    <path
+        android:fillColor="#071D36"
+        android:pathData="M0,40 L200,40 L200,60 L0,60 Z" />
+
+    <!-- Ground - dark green -->
+    <path
+        android:fillColor="#052010"
+        android:pathData="M0,80 L200,80 L200,140 L0,140 Z" />
+
+    <!-- Ground green grass strips -->
+    <path
+        android:fillColor="#0A3D20"
+        android:pathData="M0,80 L200,80 L200,90 L0,90 Z" />
+
+    <!-- Road surface - dark asphalt black -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M75,80 L125,80 L200,140 L0,140 Z" />
+
+    <!-- Road subtle blue tint reflection -->
+    <path
+        android:fillColor="#0D1F35"
+        android:pathData="M88,80 L112,80 L160,140 L40,140 Z"
+        android:fillAlpha="0.3" />
+
+    <!-- Road left white edge line -->
+    <path
+        android:fillColor="#DDDDDD"
+        android:pathData="M73,80 L76,80 L2,140 L0,140 Z" />
+
+    <!-- Road right white edge line -->
+    <path
+        android:fillColor="#DDDDDD"
+        android:pathData="M124,80 L127,80 L200,140 L197,140 Z" />
+
+    <!-- Center dashed line 1 - nearest large -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,116 L105,116 L107,130 L93,130 Z" />
+
+    <!-- Center dashed line 2 - medium -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M97,100 L103,100 L104,111 L96,111 Z" />
+
+    <!-- Center dashed line 3 - small far -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M99,86 L101,86 L101,94 L99,94 Z" />
+
+    <!-- Horizon glow - blue green mix -->
+    <path
+        android:fillColor="#1A6B8A"
+        android:pathData="M0,78 L200,78 L200,81 L0,81 Z" />
+
+    <!-- Horizon secondary glow green -->
+    <path
+        android:fillColor="#1D9E75"
+        android:pathData="M40,79 L160,79 L160,80 L40,80 Z" />
+
+    <!-- Moon - bright white blue -->
+    <path
+        android:fillColor="#D0E8FF"
+        android:pathData="M100,22 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0" />
+
+    <!-- Moon shadow to make crescent -->
+    <path
+        android:fillColor="#071D36"
+        android:pathData="M105,18 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+
+    <!-- Stars scattered -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,12 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,8 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M170,12 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M145,8 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#9FE1CB"
+        android:pathData="M75,18 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#9FE1CB"
+        android:pathData="M125,18 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,30 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <!-- Left tree trunk - dark -->
+    <path
+        android:fillColor="#021008"
+        android:pathData="M18,58 L24,58 L24,80 L18,80 Z" />
+
+    <!-- Left tree top layers - dark green to bright green -->
+    <path
+        android:fillColor="#0D4A25"
+        android:pathData="M8,44 L34,44 L30,60 L12,60 Z" />
+    <path
+        android:fillColor="#0F5C2E"
+        android:pathData="M11,32 L31,32 L28,48 L14,48 Z" />
+    <path
+        android:fillColor="#1A7A3E"
+        android:pathData="M14,20 L28,20 L26,36 L16,36 Z" />
+
+    <!-- Right tree trunk -->
+    <path
+        android:fillColor="#021008"
+        android:pathData="M176,58 L182,58 L182,80 L176,80 Z" />
+
+    <!-- Right tree top layers -->
+    <path
+        android:fillColor="#0D4A25"
+        android:pathData="M166,44 L192,44 L188,60 L170,60 Z" />
+    <path
+        android:fillColor="#0F5C2E"
+        android:pathData="M169,32 L189,32 L186,48 L172,48 Z" />
+    <path
+        android:fillColor="#1A7A3E"
+        android:pathData="M172,20 L186,20 L184,36 L174,36 Z" />
+
+    <!-- Left road sign pole -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M52,60 L54,60 L54,80 L52,80 Z" />
+
+    <!-- Left road sign board - blue -->
+    <path
+        android:fillColor="#0A3D6B"
+        android:pathData="M42,46 L66,46 L66,62 L42,62 Z" />
+
+    <!-- Left sign border -->
+    <path
+        android:fillColor="#1A6BB5"
+        android:pathData="M42,46 L66,46 L66,48 L42,48 Z" />
+    <path
+        android:fillColor="#1A6BB5"
+        android:pathData="M42,60 L66,60 L66,62 L42,62 Z" />
+    <path
+        android:fillColor="#1A6BB5"
+        android:pathData="M42,46 L44,46 L44,62 L42,62 Z" />
+    <path
+        android:fillColor="#1A6BB5"
+        android:pathData="M64,46 L66,46 L66,62 L64,62 Z" />
+
+    <!-- Left sign text lines white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,51 L58,51 L58,53 L46,53 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,55 L62,55 L62,57 L46,57 Z" />
+
+    <!-- Right road sign pole -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M146,60 L148,60 L148,80 L146,80 Z" />
+
+    <!-- Right road sign board - green -->
+    <path
+        android:fillColor="#0A3D20"
+        android:pathData="M134,46 L158,46 L158,62 L134,62 Z" />
+
+    <!-- Right sign border green bright -->
+    <path
+        android:fillColor="#1D9E75"
+        android:pathData="M134,46 L158,46 L158,48 L134,48 Z" />
+    <path
+        android:fillColor="#1D9E75"
+        android:pathData="M134,60 L158,60 L158,62 L134,62 Z" />
+    <path
+        android:fillColor="#1D9E75"
+        android:pathData="M134,46 L136,46 L136,62 L134,62 Z" />
+    <path
+        android:fillColor="#1D9E75"
+        android:pathData="M156,46 L158,46 L158,62 L156,62 Z" />
+
+    <!-- Right sign text lines white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M138,51 L150,51 L150,53 L138,53 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M138,55 L154,55 L154,57 L138,57 Z" />
+
+    <!-- Blue street lights left -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M35,45 L37,45 L37,80 L35,80 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M35,45 L48,45 L48,47 L35,47 Z" />
+    <path
+        android:fillColor="#FFE080"
+        android:pathData="M44,43 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FFE08060"
+        android:pathData="M44,43 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+    <!-- Blue street lights right -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M163,45 L165,45 L165,80 L163,80 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M152,45 L165,45 L165,47 L152,47 Z" />
+    <path
+        android:fillColor="#FFE080"
+        android:pathData="M152,43 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FFE08060"
+        android:pathData="M152,43 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+    <!-- Road light reflections on road -->
+    <path
+        android:fillColor="#1A3A5C"
+        android:pathData="M85,90 L95,90 L90,110 L80,110 Z"
+        android:fillAlpha="0.2" />
+    <path
+        android:fillColor="#1A3A5C"
+        android:pathData="M105,90 L115,90 L120,110 L110,110 Z"
+        android:fillAlpha="0.2" />
+
+</vector>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Namma-Raste Health</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="road_directory">Roads</string>
+    <string name="report_damage">Report</string>
+    <string name="contractor_info">Contractor</string>
+    <string name="success_map">Map</string>
+    <string name="taluka_health">Taluka Road Health</string>
+    <string name="total_roads">Total Roads</string>
+    <string name="healthy_roads">Healthy</string>
+    <string name="at_risk_roads">At Risk</string>
+    <string name="critical_roads">Critical</string>
+    <string name="search_roads">Search road or village...</string>
+    <string name="report_damage_title">Report Road Damage</string>
+    <string name="select_road">Select Road</string>
+    <string name="damage_type">Damage Type</string>
+    <string name="severity">Severity</string>
+    <string name="description">Description</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="best_roads">Best Maintained Roads</string>
+    <string name="health_score">Health Score</string>
+    <string name="warranty_valid">Warranty Valid</string>
+    <string name="warranty_expired">Warranty Expired</string>
+    <string name="contractor_details">Contractor Details</string>
+    <string name="no_roads_found">No roads found</string>
+    <string name="report_submitted">Report submitted successfully</string>
+    <string name="google_maps_key">AIzaSyDEvLDMUT5uIy2UMqkUsAnPpdxcoN1G5ns</string>
+</resources>

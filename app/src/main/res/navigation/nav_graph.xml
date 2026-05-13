@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.nammaraste.health.ui.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/roadsFragment"
+        android:name="com.nammaraste.health.ui.roads.RoadsFragment"
+        android:label="Roads" />
+
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.nammaraste.health.ui.report.ReportFragment"
+        android:label="Report Damage" />
+
+    <fragment
+        android:id="@+id/contractorFragment"
+        android:name="com.nammaraste.health.ui.contractor.ContractorFragment"
+        android:label="Contractors" />
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.nammaraste.health.ui.map.MapFragment"
+        android:label="Map" />
+
+</navigation>

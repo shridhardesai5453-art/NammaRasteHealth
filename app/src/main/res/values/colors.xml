@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Black Gold Theme -->
+    <color name="black_primary">#1A1A1A</color>
+    <color name="black_dark">#0D0D0D</color>
+    <color name="black_card">#242424</color>
+    <color name="black_surface">#2E2E2E</color>
+
+    <color name="gold_primary">#D4A017</color>
+    <color name="gold_light">#F5D76E</color>
+    <color name="gold_dark">#A07810</color>
+    <color name="gold_faint">#2A2210</color>
+
+    <color name="green_primary">#1D9E75</color>
+    <color name="green_dark">#085041</color>
+    <color name="green_light">#0A2A1E</color>
+
+    <color name="amber_primary">#D4A017</color>
+    <color name="amber_light">#2A2210</color>
+    <color name="red_primary">#C0392B</color>
+    <color name="red_light">#2A0D0D</color>
+    <color name="blue_primary">#2980B9</color>
+    <color name="blue_light">#0D1E2A</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FFFFFF</color>
+    <color name="gray_light">#2E2E2E</color>
+    <color name="gray_medium">#3A3A3A</color>
+    <color name="gray_text">#AAAAAA</color>
+    <color name="card_bg">#242424</color>
+    <color name="screen_bg">#141414</color>
+</resources>
